@@ -1,13 +1,13 @@
 {% set name = "ubermag" %}
-{% set version = "2025.6" %}
+{% set version = "2026.12" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: a4c71d9480bfe16e3e7c1fa395820873fb17edbb17811f8d2959dd0b4871acab
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: cee03eeafd7f60eb7c7564582d2f40ac86d8d999aa939479b82ab08b7f04c0df
 
 build:
   noarch: python
