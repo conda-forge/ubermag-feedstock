@@ -1,13 +1,13 @@
 {% set name = "ubermag" %}
-{% set version = "2025.6" %}
+{% set version = "2026.12" %}
 
 package:
   name: {{ name|lower }}
-  version: {{ version }}
+  version: "{{ version }}"
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: a4c71d9480bfe16e3e7c1fa395820873fb17edbb17811f8d2959dd0b4871acab
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: cee03eeafd7f60eb7c7564582d2f40ac86d8d999aa939479b82ab08b7f04c0df
 
 build:
   noarch: python
@@ -22,15 +22,15 @@ requirements:
   run:
     - python >={{ python_min }}
     - jupyterlab >=3.0
-    - discretisedfield ==0.92.0
-    - mag2exp ==0.64.0
-    - micromagneticdata ==0.66.0
-    - micromagneticmodel ==0.65.0
-    - micromagnetictests ==0.64.0
-    - mumax3c ==0.4.0
-    - oommfc ==0.66.0
-    - ubermagtable ==0.62.0
-    - ubermagutil ==0.64.0
+    - discretisedfield ==0.93.0
+    - mag2exp ==0.64.1
+    - micromagneticdata ==0.67.0
+    - micromagneticmodel ==0.66.0
+    - micromagnetictests ==0.64.1
+    - mumax3c ==0.5.0
+    - oommfc ==0.67.0
+    - ubermagtable ==0.63.0
+    - ubermagutil ==0.64.1
 
 test:
   requires:
